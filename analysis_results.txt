@@ -1,0 +1,29 @@
+FLOPs analysis:
+Batch 4: FLOPs=6.75e+10, Params=8.64e+07
+Batch 32: FLOPs=5.40e+11, Params=8.64e+07
+Batch 128: FLOPs=2.16e+12, Params=8.64e+07
+Batch 512: FLOPs=8.63e+12, Params=8.64e+07
+
+Arithmetic Intensity (FLOP/byte):
+Batch 4:
+  QKV_projection_AI: 7.94
+  Attention_QK_AI: 197.00
+  FFN_first_AI: 7.95
+  FFN_second_AI: 7.95
+Batch 32:
+  QKV_projection_AI: 60.63
+  Attention_QK_AI: 197.00
+  FFN_first_AI: 60.83
+  FFN_second_AI: 60.83
+Batch 128:
+  QKV_projection_AI: 209.45
+  Attention_QK_AI: 197.00
+  FFN_first_AI: 211.86
+  FFN_second_AI: 211.86
+Batch 512:
+  QKV_projection_AI: 542.12
+  Attention_QK_AI: 197.00
+  FFN_first_AI: 558.55
+  FFN_second_AI: 558.55
+
+Nvidia A10 Roofline AI: 52.00 FLOP/byte
